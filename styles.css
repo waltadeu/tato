@@ -85,7 +85,7 @@ body::after {
   border-bottom: 1px solid var(--line);
 }
 .brand-logo {
-  height: 30px;
+  height: 50px;
   width: auto;
   mix-blend-mode: screen;
   transition: transform 0.4s var(--ease);
