@@ -79,7 +79,8 @@ body::after {
   justify-content: space-between;
   gap: 16px;
   padding: 10px 24px;
-  background: rgba(5, 5, 5, 0.82);
+  background: black;
+  /*background: rgba(5, 5, 5, 0.82);*/
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
